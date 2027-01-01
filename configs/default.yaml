@@ -1,0 +1,14 @@
+# Default configuration. Any key of press_rip.config.Config may be overridden here.
+seed: 42
+n_jobs: 1500
+healthy_end: 400        # jobs 0..399 are the healthy training window
+test_start: 400
+glitch_rate: 0.01       # isolated benign spikes (nuisance events)
+limit_quantile: 0.99    # T2 / Q limit on out-of-fold healthy residuals
+cusum_k: 0.5
+cusum_h: 8.0
+cusum_cap: 1.1          # CUSUM capped at cap*h => alarm clears ~2 jobs after a fault ends
+max_far_per100: 2.0     # tuning constraint: false alerts per 100 healthy jobs
+eval_seeds: 15
+severities: [1.0, 0.5, 0.25, 0.1]
+# persist_k / persist_n / z_strong are chosen by `press-rip run` on validation streams

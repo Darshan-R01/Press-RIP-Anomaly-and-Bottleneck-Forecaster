@@ -1,0 +1,5 @@
+true_fault,icc,none,nozzle,rip,watch
+delta_e_drift,119,11,7,0,3
+magenta_head_fault,0,0,109,0,1
+none,6,697,3,1,53
+rip_bottleneck,0,0,0,89,1

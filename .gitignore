@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+*.egg-info/
+models/
+.pytest_cache/
+.ruff_cache/
+data/*.csv
+!data/.gitkeep
